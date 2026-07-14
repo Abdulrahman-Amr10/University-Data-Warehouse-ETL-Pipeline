@@ -1,0 +1,16 @@
+staff_id,staff_name,dept_id,role,hire_date
+1,Jenny Wood,4,Security,2022-05-01
+2,Laura Garza,3,Admin,2022-05-01
+3,Sharon Hall,2,Security,2022-05-01
+4,Alyssa Huffman,4,Admin,2022-05-01
+5,Jason Cook,5,IT,2022-05-01
+6,Katie Paul,1,Admin,2022-05-01
+7,Cheryl Randall,3,Security,2022-05-01
+8,Christopher Ramos,5,Admin,2022-05-01
+9,Robert Fitzgerald,2,Maintenance,2022-05-01
+10,Scott Turner,2,IT,2022-05-01
+11,Jose Wallace,5,IT,2022-05-01
+12,Zachary Blackburn,4,Security,2022-05-01
+13,Mr. Joseph Lopez,1,Maintenance,2022-05-01
+14,Benjamin Cohen,3,Security,2022-05-01
+15,Kevin Wheeler,3,Admin,2022-05-01

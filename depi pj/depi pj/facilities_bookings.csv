@@ -1,0 +1,16 @@
+booking_id,facility_name,booked_by_type,dept_id,instructor_id,booking_date,start_time,end_time
+1,Conference Room A,Department,4,,2026-04-12,10:00:00,12:00:00
+2,Main Lab,Department,1,,2026-04-12,10:00:00,12:00:00
+3,Conference Room A,Department,5,,2026-04-12,10:00:00,12:00:00
+4,Main Lab,Department,5,,2026-04-12,10:00:00,12:00:00
+5,Main Lab,Department,3,,2026-04-12,10:00:00,12:00:00
+6,Main Lab,Department,3,,2026-04-12,10:00:00,12:00:00
+7,Main Lab,Department,2,,2026-04-12,10:00:00,12:00:00
+8,Conference Room A,Department,1,,2026-04-12,10:00:00,12:00:00
+9,Auditorium,Department,3,,2026-04-12,10:00:00,12:00:00
+10,Auditorium,Department,5,,2026-04-12,10:00:00,12:00:00
+11,Auditorium,Department,5,,2026-04-12,10:00:00,12:00:00
+12,Auditorium,Department,2,,2026-04-12,10:00:00,12:00:00
+13,Main Lab,Department,1,,2026-04-12,10:00:00,12:00:00
+14,Conference Room A,Department,3,,2026-04-12,10:00:00,12:00:00
+15,Main Lab,Department,2,,2026-04-12,10:00:00,12:00:00

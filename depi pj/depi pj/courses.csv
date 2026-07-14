@@ -1,0 +1,11 @@
+course_id,course_name,credits,instructor_id
+1,Introduction to CS,3,5
+2,Database Systems,4,7
+3,Data Engineering,3,14
+4,Software Engineering,3,13
+5,Calculus I,3,6
+6,Discrete Math,3,20
+7,Machine Learning,4,19
+8,Business Management,3,10
+9,Data Warehouses,3,13
+10,Network Security,3,18
